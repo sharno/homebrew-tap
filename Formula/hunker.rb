@@ -4,23 +4,23 @@ class Hunker < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sharno/hunker/releases/download/v0.8.0/hunker-v0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "219570ff8201cfca758f0161faf7793eafd5e2acb6b0fb57085c9d354a8accb5"
+      url "https://github.com/sharno/hunker/releases/download/v0.9.0/hunker-v0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ab596d3721aab0a9c89f42e96d146b8fc20fcfb97807532067d41693e6084c24"
     end
     on_intel do
-      url "https://github.com/sharno/hunker/releases/download/v0.8.0/hunker-v0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "70d736ade08264aa7830671d0a776a517746ec7d20767b596339fc85023211eb"
+      url "https://github.com/sharno/hunker/releases/download/v0.9.0/hunker-v0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d47b67af3ac55009dea3f6917469aa3b9b50e2ecfe50123dcc3d22bd687e7615"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sharno/hunker/releases/download/v0.8.0/hunker-v0.8.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8ef7f5e4ffd65b21eb1a4d1d4d4c86e5cecb447977b90f6aaccbbf903f7f7483"
+      url "https://github.com/sharno/hunker/releases/download/v0.9.0/hunker-v0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0d2090c21c7d878a43fb0dee6f852536716c8683895a87ae91e359b385006c07"
     end
     on_intel do
-      url "https://github.com/sharno/hunker/releases/download/v0.8.0/hunker-v0.8.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "06a5d6e36cd319f8f2969df7b8a8f33d91d58712f8d07d863fd63c3009a0d466"
+      url "https://github.com/sharno/hunker/releases/download/v0.9.0/hunker-v0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6df21eef5242804fafc386d3a5c7f7cfa5a754a5f0e2addb753253f051487009"
     end
   end
 
