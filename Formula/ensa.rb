@@ -32,7 +32,7 @@ class Ensa < Formula
 
   def caveats
     <<~EOS
-      See what ensa would delete with . To run it daily:
+      See what ensa would delete with `ensa plan`. To run it daily:
         ensa schedule install
       To seed new git worktrees with their siblings' build output:
         ensa hook install
