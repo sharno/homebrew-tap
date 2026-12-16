@@ -1,28 +1,28 @@
 class Ensa < Formula
   desc "Free disk space for AI coding agents and their git worktrees"
   homepage "https://github.com/sharno/ensa"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/sharno/ensa/releases/download/v0.3.0/ensa-aarch64-apple-darwin.tar.gz"
-      sha256 "a1620d7b1816b8e0091d80e16f2a79890a7336f8aaaa0644ec75a106cc301b48"
+      url "https://github.com/sharno/ensa/releases/download/v0.4.0/ensa-aarch64-apple-darwin.tar.gz"
+      sha256 "785ad32df2f3fd33816bd52b767c83120c391df71ce2ae97012cf5b3276de502"
     end
     on_intel do
-      url "https://github.com/sharno/ensa/releases/download/v0.3.0/ensa-x86_64-apple-darwin.tar.gz"
-      sha256 "9ea2f31991870cb045c122f6fcfe940a057df618e766930d27ca9e47ba69eb79"
+      url "https://github.com/sharno/ensa/releases/download/v0.4.0/ensa-x86_64-apple-darwin.tar.gz"
+      sha256 "05167e60d173b0b89a4c9402bdcf086eff4bdd042897bb6ba044240d2d26a072"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sharno/ensa/releases/download/v0.3.0/ensa-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e87dd1e29abdac02c30efb55e943ded4c39491a30614a6a35604b70761e8d802"
+      url "https://github.com/sharno/ensa/releases/download/v0.4.0/ensa-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f6ec1590a66ca1dd74d6c102c8d254f9760b6edd3e92007dafcf35fbf9a9e18a"
     end
     on_intel do
-      url "https://github.com/sharno/ensa/releases/download/v0.3.0/ensa-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "172d578d85dbc769399eb5cac1610c7bbd11dd3f94ffd3befad9e187753720a5"
+      url "https://github.com/sharno/ensa/releases/download/v0.4.0/ensa-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "128e5f3b975d3428244e6255bde707554415faa5a30382dd0e9bdb8747855f29"
     end
   end
 
